@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .masonry-grid {
+    column-count: 1;
+    column-gap: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .masonry-grid {
+      column-count: 2;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .masonry-grid {
+      column-count: 3;
+    }
+  }
+  
+  @media (min-width: 1280px) {
+    .masonry-grid {
+      column-count: 4;
+    }
+  }
+
+  .masonry-item {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+  }
+  
+  /* Material 3 specific elevations */
+  .elevation-1 {
+    box-shadow: 0 1px 3px 1px rgba(0, 0, 0, 0.15), 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  }
+  .elevation-2 {
+    box-shadow: 0 2px 6px 2px rgba(0, 0, 0, 0.15), 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  }
+  .elevation-3 {
+    box-shadow: 0 4px 8px 3px rgba(0, 0, 0, 0.15), 0 1px 3px 0 rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Quill Editor Overrides */
+.ql-toolbar.ql-snow {
+  border-radius: 1rem 1rem 0 0;
+  border-color: #e5e7eb !important;
+  background-color: #f9fafb;
+}
+.ql-container.ql-snow {
+  border-radius: 0 0 1rem 1rem;
+  border-color: #e5e7eb !important;
+  background-color: #ffffff;
+  border-bottom-width: 1px !important;
+}
+.ql-editor {
+  min-height: 180px;
+  font-size: 1rem;
+  padding-bottom: 3.5rem; /* Space for the floating mic button */
+}
+
+/* Rendered Note Content Styles */
+.note-content p { margin-bottom: 0.5em; }
+.note-content p:last-child { margin-bottom: 0; }
+.note-content ul { list-style-type: disc; padding-left: 1.5em; margin-bottom: 0.5em; }
+.note-content ol { list-style-type: decimal; padding-left: 1.5em; margin-bottom: 0.5em; }
+.note-content strong { font-weight: 600; color: #111827; }
+.note-content em { font-style: italic; }
+.note-content u { text-decoration: underline; }
+.note-content s { text-decoration: line-through; }
+.note-content h1 { font-size: 1.5em; font-weight: 700; margin-top: 0.5em; margin-bottom: 0.25em; color: #111827; }
+.note-content h2 { font-size: 1.25em; font-weight: 600; margin-top: 0.5em; margin-bottom: 0.25em; color: #111827; }
+.note-content blockquote { border-left: 4px solid #e5e7eb; padding-left: 1rem; color: #6b7280; font-style: italic; }
+.note-content code { background-color: #f3f4f6; padding: 0.2em 0.4em; border-radius: 0.25rem; font-family: monospace; }
+.note-content pre { background-color: #1f2937; color: #f9fafb; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; margin-bottom: 0.5em; }
+.note-content .ql-align-center { text-align: center; }
+.note-content .ql-align-right { text-align: right; }
+.note-content .ql-align-justify { text-align: justify; }
+.note-content .ql-font-serif { font-family: Georgia, Cambria, "Times New Roman", Times, serif; }
+.note-content .ql-font-monospace { font-family: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
